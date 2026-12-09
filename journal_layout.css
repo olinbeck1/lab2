@@ -15,14 +15,18 @@ body {
   background-color: #A8F0F0;
   text-align: right;
   padding: 5px;
+  border: none;
 }
 
+.header h1,
 .header h2 {
   margin: 0;
+  border: none;
 }
 
 .tagline {
   font-size: 14pt;
+  border: none;
 }
 
 .entry {
@@ -35,18 +39,21 @@ body {
 }
 
 .entry h2 {
+  border: none;
   border-bottom: 2px dashed blue;
-  margin-top: 0;
+  margin: 0 0 10px 0;
 }
 
 .entry p {
   text-align: justify;
+  margin-top: 5px;
+  margin-bottom: 5px;
 }
 
 .entry img {
   float: right;
   margin-left: 10px;
-  margin-bottom: 10px;
+  margin-bottom: 5px;
 }
 
 .spacer {
